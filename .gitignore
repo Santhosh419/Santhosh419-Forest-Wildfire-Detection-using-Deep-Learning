@@ -1,0 +1,5 @@
+ForestFire/model/X.txt.npy
+ForestFire/model/extension_weights.hdf5
+ForestFire/model/vggnet_weights.hdf5
+__pycache__/
+*.pyc
